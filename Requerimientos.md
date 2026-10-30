@@ -18,10 +18,13 @@
 |RQ15|El sistema deberá verificar si la respuesta proporcionada por el jugador coincide con la solución correcta del desafío. Si la respuesta es correcta, el jugador podrá continuar. Si es incorrecto se aplicarán las consecuencias correspondientes.
 |RQ16|El sistema deberá actualizar la puntuación del jugador de acuerdo con su desempeño durante la partida. Las respuestas correctas podrán aumentar la puntuación, mientras que los errores generarán una penalización definida por las reglas del juego.
 |RQ17|El sistema deberá mantener una racha de respuestas correctas consecutivas. La racha podrá utilizarse posteriormente como elemento adicional del sistema de puntuación.
-|RQ19|
-|RQ20|
-|RQ21|
-|RQ22|
-|RQ23|
-|RQ24|
-|RQ25|
+|RQ19|El sistema deberá controlar la cantidad de vidas disponibles del jugador. Cuando el jugador comete un error en un desafío que implica pérdida de vida, el sistema deberá disminuir su cantidad de vidas.
+|RQ20|Cuando el jugador pierda una vida, el sistema deberá mostrar una breve animación en consola que represente el efecto del error antes de actualizar visualmente la cantidad de vidas.
+|RQ21|El sistema deberá proporcionar retroalimentación sonora o visual relacionada con el resultado de los desafíos. Cuando el jugador resuelva correctamente un desafío, el sistema podrá reproducir un fragmento musical correspondiente.
+|RQ22|Cada desafío correctamente resuelto deberá contribuir a la reconstrucción progresiva de la obra musical seleccionada. El sistema deberá registrar la cantidad de fragmentos completados por el jugador.
+|RQ23|El sistema deberá comprobar si el jugador ha completado todos los fragmentos requeridos de la obra seleccionada. Cuando todos los fragmentos hayan sido completados, se deberá activar la condición de victoria.
+|RQ24|El jugador ganará la partida cuando haya completado correctamente todos los fragmentos necesarios de la obra musical seleccionada. El sistema deberá mostrar un mensaje de victoria y la información final de la partida.
+|RQ25|El sistema deberá finalizar la partida cuando la cantidad de vidas del jugador llegue a cero. Se deberá mostrar una pantalla o mensaje de derrota con los resultados obtenidos.
+|RQ26|El sistema deberá registrar el tiempo empleado por el jugador desde el inicio de la partida hasta su finalización. El tiempo podrá utilizarse como parte de la información final y posteriormente como elemento de puntuación.
+|RQ27|Durante la partida, el sistema deberá permitir visualizar información relevante del jugador como Nombre, vidas, Puntuación, racha, nivel, fragmentos y tiempo.
+|RQ28|El sistema deberá finalizar correctamente la partida cuando se cumpla una de las siguientes condiciones: <br>Victoria: Todos los fragmentos musicales completados <br>Derrota: Vidas = 0
