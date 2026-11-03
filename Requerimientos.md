@@ -28,3 +28,4 @@
 |RQ26|El sistema deberá registrar el tiempo empleado por el jugador desde el inicio de la partida hasta su finalización. El tiempo podrá utilizarse como parte de la información final y posteriormente como elemento de puntuación.
 |RQ27|Durante la partida, el sistema deberá permitir visualizar información relevante del jugador como Nombre, vidas, Puntuación, racha, nivel, fragmentos y tiempo.
 |RQ28|El sistema deberá finalizar correctamente la partida cuando se cumpla una de las siguientes condiciones: <br>Victoria: Todos los fragmentos musicales completados <br>Derrota: Vidas = 0
+|RQ29|El sistema debera mostrar un menu con las intrucciones de como funciona el juego.
