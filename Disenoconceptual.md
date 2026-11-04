@@ -1,3 +1,4 @@
 # Diagrama conceptual
 
-<img width="1558" height="1432" alt="Diagrama de Clases Laberinto y Partitura Juego" src="https://github.com/user-attachments/assets/e64a8364-1701-46c5-9ba7-e13e642c2aa4" />
+
+<img width="1848" height="1432" alt="Diagrama de Clases Laberinto y Partitura Juego (3)" src="https://github.com/user-attachments/assets/3fc43ee5-600d-4907-9e43-e9eda2ec12ef" />
